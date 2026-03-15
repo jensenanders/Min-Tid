@@ -6,7 +6,7 @@
 //
 
 import Testing
-@testable import Min_Tid
+@testable import hurtigtid
 
 struct Min_TidTests {
 
