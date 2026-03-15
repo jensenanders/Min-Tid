@@ -168,7 +168,9 @@ struct RegistrerView: View {
         visTimer = Date().timeIntervalSince(fra)
         timerAktiv = true
         timer = Timer.scheduledTimer(withTimeInterval: 1.0, repeats: true) { _ in
-            visTimer = Date().timeIntervalSince(fra)
+            Task { @MainActor in
+                visTimer = Date().timeIntervalSince(fra)
+            }
         }
     }
 
