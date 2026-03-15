@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="da">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Min Tid – Information</title>
+  <meta name="description" content="Information, support og privatlivspolitik for Min Tid-appen." />
+  <style>
+    :root{--bg:#0b1220;--card:#101a33;--text:#e6e9f2;--muted:#a9b2c7;--link:#7aa2ff;--border:#223056}
+    body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial;line-height:1.55;background:linear-gradient(180deg,#070b14, var(--bg));color:var(--text)}
+    header,main,footer{max-width:900px;margin:0 auto;padding:24px}
+    .card{background:rgba(16,26,51,.75);border:1px solid var(--border);border-radius:14px;padding:18px 18px;backdrop-filter: blur(6px)}
+    h1{margin:.2rem 0 0.6rem;font-size:2rem}
+    h2{margin:1.2rem 0 .5rem;font-size:1.2rem}
+    p,li{color:var(--text)}
+    .muted{color:var(--muted)}
+    a{color:var(--link);text-decoration:none}
+    a:hover{text-decoration:underline}
+    .nav{display:flex;gap:14px;flex-wrap:wrap;margin-top:10px}
+    .pill{display:inline-block;padding:8px 12px;border:1px solid var(--border);border-radius:999px;background:#0c1530}
+    .grid{display:grid;grid-template-columns:1fr;gap:14px}
+    @media (min-width:820px){.grid{grid-template-columns:1fr 1fr}}
+    code{background:#0a1228;border:1px solid var(--border);padding:2px 6px;border-radius:8px}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="card">
+      <h1>Min Tid</h1>
+      <p class="muted">App-info, support og privatliv.</p>
+      <div class="nav">
+        <a class="pill" href="privacy.html">Privatlivspolitik</a>
+        <a class="pill" href="#support">Support</a>
+        <a class="pill" href="#ansvar">Ansvarsfraskrivelse</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="grid">
+      <section class="card">
+        <h2>Om appen</h2>
+        <p><strong>Min Tid</strong> er en app, der hjælper dig med at holde styr på din tid på en enkel måde.</p>
+        <ul>
+          <li>Fokus på enkelhed og lokal funktionalitet</li>
+          <li>Ingen tracking af brugeradfærd</li>
+          <li>Ingen kryptering anvendes i appen</li>
+        </ul>
+        <p class="muted">Bemærk: Hvis appen på et tidspunkt får nye funktioner (fx synkronisering, login, analytics), kan denne side og privatlivspolitikken blive opdateret.</p>
+      </section>
+
+      <section id="support" class="card">
+        <h2>Support</h2>
+        <p>Har du spørgsmål, fejlrapporter eller forslag, kan du kontakte udvikleren her:</p>
+        <ul>
+          <li>E-mail: <a href="mailto:support@jensenanders.dk">support@jensenanders.dk</a> <span class="muted">(skift gerne til din rigtige support-mail)</span></li>
+        </ul>
+        <p class="muted">Hvis du hellere vil bruge GitHub Issues, kan du aktivere det i repo’et og linke hertil.</p>
+      </section>
+
+      <section id="ansvar" class="card">
+        <h2>Ansvarsfraskrivelse</h2>
+        <p>Appen leveres <em>“som den er”</em> uden garantier. Du bruger appen på eget ansvar.</p>
+        <p>Udvikleren fraskriver sig ethvert ansvar for tab, skader eller andre konsekvenser, der måtte opstå ved brug af appen.</p>
+      </section>
+
+      <section class="card">
+        <h2>Privatliv</h2>
+        <p>Læs privatlivspolitikken her: <a href="privacy.html">Privatlivspolitik</a>.</p>
+        <p class="muted">Sidst opdateret: 2026-03-15</p>
+      </section>
+    </div>
+  </main>
+
+  <footer>
+    <div class="card">
+      <p class="muted">© <span id="year"></span> Min Tid</p>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
